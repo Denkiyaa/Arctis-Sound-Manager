@@ -148,20 +148,20 @@ A Linux GUI for SteelSeries Arctis headsets — device settings, 4-channel audio
 | Device | Working | Users | Product ID(s) |
 |---|---|---|---|
 | Arctis 1 / 7X / 7P Wireless | ✅ | 10 | $\color{royalblue}{\textbf{12b3}}$, 12b6, 12d5, 12d7 |
-| Arctis 7 / 7 2019 / Pro 2019 / Pro GameDAC | ✅ | 55 | 1260, $\color{royalblue}{\textbf{12ad}}$, 1252, $\color{royalblue}{\textbf{1280}}$ |
+| Arctis 7 / 7 2019 / Pro 2019 / Pro GameDAC | ✅ | 57 | 1260, $\color{royalblue}{\textbf{12ad}}$, 1252, $\color{royalblue}{\textbf{1280}}$ |
 | Arctis 7+ / PS5 / Xbox / Destiny | ✅ | 65 | $\color{royalblue}{\textbf{220e}}$, $\color{royalblue}{\textbf{2212}}$, 2216, 2236 |
 | Arctis 9 Wireless | ✅ | 33 | $\color{royalblue}{\textbf{12c2}}$ |
 | Arctis Pro Wireless | ✅ | 77 | $\color{royalblue}{\textbf{1290}}$, 1294 |
-| Arctis Nova Pro Wireless / X | ✅ | 670 | $\color{royalblue}{\textbf{12e0}}$, $\color{royalblue}{\textbf{12e5}}$, $\color{royalblue}{\textbf{225d}}$ |
+| Arctis Nova Pro Wireless / X | ✅ | 673 | $\color{royalblue}{\textbf{12e0}}$, $\color{royalblue}{\textbf{12e5}}$, $\color{royalblue}{\textbf{225d}}$ |
 | Arctis Nova Pro Wired / Xbox Wired | ✅ | 75 | $\color{royalblue}{\textbf{12cb}}$, $\color{royalblue}{\textbf{12cd}}$ |
 | Arctis Nova Pro Omni | ✅ | 111 | $\color{royalblue}{\textbf{2290}}$ |
 | Arctis Nova 3 | ✅ | 21 | $\color{royalblue}{\textbf{12ec}}$ |
-| Arctis Nova 3P / 3X Wireless | ✅ | 70 | $\color{royalblue}{\textbf{2269}}$, $\color{royalblue}{\textbf{226d}}$ |
+| Arctis Nova 3P / 3X Wireless | ✅ | 71 | $\color{royalblue}{\textbf{2269}}$, $\color{royalblue}{\textbf{226d}}$ |
 | Arctis Nova 5 / 5X | ✅ | 182 | $\color{royalblue}{\textbf{2232}}$, $\color{royalblue}{\textbf{2253}}$, 2255, 2264 |
 | Arctis Nova 7 Gen 1 | ✅ | 86 | $\color{royalblue}{\textbf{2202}}$, $\color{royalblue}{\textbf{2206}}$, 223a, 227a, 22a4 |
-| Arctis Nova 7 Gen 2 | ✅ | 326 | $\color{royalblue}{\textbf{22a1}}$, $\color{royalblue}{\textbf{227e}}$, 2258, $\color{royalblue}{\textbf{229e}}$, 22a9, $\color{royalblue}{\textbf{22a5}}$, 22ab |
+| Arctis Nova 7 Gen 2 | ✅ | 329 | $\color{royalblue}{\textbf{22a1}}$, $\color{royalblue}{\textbf{227e}}$, 2258, $\color{royalblue}{\textbf{229e}}$, 22a9, $\color{royalblue}{\textbf{22a5}}$, 22ab |
 | Arctis Nova 7P | ✅ | 24 | 220a, $\color{royalblue}{\textbf{22a7}}$ |
-| Arctis Nova Elite | ✅ | 67 | $\color{royalblue}{\textbf{2244}}$, 2249, $\color{royalblue}{\textbf{2270}}$ |
+| Arctis Nova Elite | ✅ | 68 | $\color{royalblue}{\textbf{2244}}$, 2249, $\color{royalblue}{\textbf{2270}}$ |
 | Arctis GameBuds / GameBuds X | ✅ | 50 | $\color{royalblue}{\textbf{230a}}$, $\color{royalblue}{\textbf{2317}}$ |
 <!-- STATS:DEVICES:END -->
 
@@ -731,7 +731,7 @@ To request a new language, open a [GitHub issue](https://github.com/loteran/Arct
 ## Community stats
 
 <!-- STATS:META:START -->
-_Based on **2006** anonymous data points — last updated 2026-12-17_
+_Based on **2017** anonymous data points — last updated 2026-12-18_
 <!-- STATS:META:END -->
 
 > Anonymous usage data shared voluntarily by opted-in users.
@@ -743,24 +743,24 @@ _Based on **2006** anonymous data points — last updated 2026-12-17_
 <!-- STATS:TESTED_DISTROS:START -->
 | Distribution | Install method | Users |
 |---|---|---|
-| CachyOS | 🎯 AUR | 👥 808 |
-| Arch Linux | 🎯 AUR | 👥 422 |
+| CachyOS | 🎯 AUR | 👥 812 |
+| Arch Linux | 🎯 AUR | 👥 423 |
 | Linux Mint 22.3 | 🎯 PPA | 👥 98 |
-| Ubuntu 26.04.1 LTS | 🎯 PPA | 👥 82 |
+| Ubuntu 26.04.1 LTS | 🎯 PPA | 👥 83 |
 | Nobara Linux 44 (KDE Plasma Desktop Edition) | 🎯 COPR | 👥 71 |
 | Fedora Linux 44 (KDE Plasma Desktop Edition) | 🎯 COPR | 👥 68 |
 | Fedora Linux 45 (KDE Plasma Desktop Edition) | 🎯 COPR | 👥 49 |
 | Nobara | 🎯 COPR | 👥 45 |
+| Omarchy | 🎯 AUR | 👥 41 |
 | Pop!_OS 24.04 LTS | 🎯 PPA | 👥 40 |
-| Omarchy | 🎯 AUR | 👥 38 |
 | EndeavourOS | 🎯 AUR | 👥 37 |
 | Fedora Linux 44 (Workstation Edition) | 🎯 COPR | 👥 24 |
 | Ubuntu 26.04 LTS | 🎯 PPA | 👥 17 |
 | Nobara Linux 44 | 🎯 COPR | 👥 17 |
 | Garuda Linux | 🎯 AUR | 👥 17 |
+| Fedora Linux 45 (Workstation Edition) | 🎯 COPR | 👥 15 |
 | Nobara Linux 43 (KDE Plasma Desktop Edition) | 🎯 COPR | 👥 14 |
 | Manjaro Linux | 🎯 AUR | 👥 13 |
-| Fedora Linux 45 (Workstation Edition) | 🎯 COPR | 👥 13 |
 | Ubuntu 26.10 | 🎯 PPA | 👥 10 |
 | Debian GNU/Linux 13 (trixie) | 🎯 PPA | 👥 9 |
 | Bazzite | 📦 Source | 👥 9 |
@@ -782,18 +782,18 @@ _Based on **2006** anonymous data points — last updated 2026-12-17_
 <!-- STATS:HEADSETS:START -->
 | Headset | Installs |
 |---|---|
-| Arctis Nova Pro Wireless | 670 |
-| Arctis Nova 7 (Gen 2) | 326 |
+| Arctis Nova Pro Wireless | 673 |
+| Arctis Nova 7 (Gen 2) | 329 |
 | Arctis Nova 5 Wireless | 182 |
 | Arctis Nova Pro Omni | 111 |
 | Arctis Nova 7 (Gen 1) | 86 |
 | Arctis Pro Wireless | 77 |
 | Arctis Nova Pro Wired | 75 |
-| Arctis Nova 3 Wireless | 70 |
-| Arctis Nova Elite | 67 |
+| Arctis Nova 3 Wireless | 71 |
+| Arctis Nova Elite | 68 |
 | Arctis 7+ | 65 |
 | Arctis GameBuds | 50 |
-| Arctis 7/Pro Gaming | 43 |
+| Arctis 7/Pro Gaming | 45 |
 | Arctis 9 Wireless | 33 |
 | Arctis Nova 7P (Gen 2) | 33 |
 | Arctis Nova 3 | 21 |
@@ -804,16 +804,16 @@ _Based on **2006** anonymous data points — last updated 2026-12-17_
 <!-- STATS:DISTROS:START -->
 | Distribution | Installs |
 |---|---|
-| CachyOS | 808 |
-| Arch Linux | 422 |
+| CachyOS | 812 |
+| Arch Linux | 423 |
 | Linux Mint 22.3 | 98 |
-| Ubuntu 26.04.1 LTS | 82 |
+| Ubuntu 26.04.1 LTS | 83 |
 | Nobara Linux 44 (KDE Plasma Desktop Edition) | 71 |
 | Fedora Linux 44 (KDE Plasma Desktop Edition) | 68 |
 | Fedora Linux 45 (KDE Plasma Desktop Edition) | 49 |
 | Nobara | 45 |
+| Omarchy | 41 |
 | Pop!_OS 24.04 LTS | 40 |
-| Omarchy | 38 |
 | EndeavourOS | 37 |
 | Fedora Linux 44 (Workstation Edition) | 24 |
 | Ubuntu 26.04 LTS | 17 |
